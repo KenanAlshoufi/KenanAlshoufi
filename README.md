@@ -89,7 +89,7 @@ I focus on building backend applications using C# and ASP.NET Core, designing re
 <h3 align="center">🧰 Development Tools</h3>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,swagger" />
+<img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode" />
 </p>
 
 <p align="center">
